@@ -1,0 +1,72 @@
+*.rtf
+*.docx
+*.doc
+*.tex
+*.encr
+*.aux
+*.pdf
+data_analysis_files*
+.RDataTmp
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.png
+*.log
+*.xlsx
+*.csv
+# Include the following xlsx files
+!greek_names.xlsx
+!attiki_list_residents.xlsx
+!thessaloniki_trainees.xlsx
+!imputed_name_one.csv
+tables
+credentials.json
+saved_tokens.py
+token.json
+*.html
+media/eipes.png
+example*
+*.pickle
+# IntelliJ project files
+.idea
+*.iml
+out
+gen=
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
